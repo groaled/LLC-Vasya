@@ -4,4 +4,4 @@ def plus(a,b):
 
 def mul(a,b):
     """Умножает два числа."""
-    pass
+    return a*b
