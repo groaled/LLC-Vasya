@@ -4,4 +4,4 @@ def plus(a,b):
 
 def minus(a,b):
     """Вычитает второе число из первого."""
-    pass
+    return a-b
